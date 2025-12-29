@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Tagesschrift";
+  src: url("/fonts/Tagesschrift.ttf");
+}
+
+html, body {
+  font-family: "Tagesschrift", serif;
+  background-color: #F2ECE1;
+  color: #4A3F35;
+}
+
